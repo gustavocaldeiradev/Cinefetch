@@ -1,8 +1,32 @@
 # CineFetch — Changelog / Histórico de versões
 
+## v1.0.0 — All-in-One
+
+**Estado / Status:** versão oficial publicada para Windows x64. / Official Windows x64 release published.
+
+[Descarregar / Download v1.0.0](https://github.com/gustavocaldeiradev/Cinefetch/releases/download/v1.0.0/Instalar_CineFetch_v1.0.0_Windows_x64.exe) · [Release](https://github.com/gustavocaldeiradev/Cinefetch/releases/tag/v1.0.0)
+
+### Português (Portugal)
+- Prowlarr integrado para gerir indexadores compatíveis.
+- Catálogo TMDB e resolução complementar de metadados; associações avançadas de temporadas.
+- Gestão de addons compatíveis com Stremio.
+- Acompanhamento de séries e organização automática de filmes e episódios, com integração opcional Jellyfin.
+- Funcionamento em segundo plano, controlos na área de notificação e Modo Gaming.
+- Fila persistente de transferências e opção de arranque com Windows.
+- Interface em português e inglês.
+
+### English
+- Integrated Prowlarr for managing compatible indexers.
+- TMDB catalogue and complementary metadata resolution; advanced season mappings.
+- Stremio-compatible addon management.
+- Series tracking and automatic movie and episode organisation, with optional Jellyfin integration.
+- Background operation, notification-area controls and Gaming Mode.
+- Persistent transfer queue and optional Windows startup.
+- Portuguese and English interface.
+
 ## v0.9.6 — Metadata Language Fix
 
-**Estado / Status:** instalador Windows x64 publicado como pré-release. / Windows x64 installer published as a pre-release.
+**Estado / Status:** instalador Windows x64 publicado. / Windows x64 installer published.
 
 [Descarregar / Download v0.9.6](https://github.com/gustavocaldeiradev/Cinefetch/releases/download/v0.9.6/Instalar_CineFetch_v0.9.6_Windows_x64.exe)
 
