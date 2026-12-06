@@ -1,0 +1,13 @@
+{
+  "streams": [
+    {
+      "name": "Big Buck Bunny (2008)",
+      "title": "Creative Commons • Blender Open Movie",
+      "description": "© 2008 Blender Foundation | www.bigbuckbunny.org • CC BY 3.0 • https://creativecommons.org/licenses/by/3.0/",
+      "infoHash": "dd8255ecdc7ca55fb0bbf81323d87062db1f6d1c",
+      "sources": [
+        "tracker:udp://tracker.opentrackr.org:1337"
+      ]
+    }
+  ]
+}
