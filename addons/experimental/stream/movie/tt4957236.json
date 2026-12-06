@@ -1,0 +1,13 @@
+{
+  "streams": [
+    {
+      "name": "Cosmos Laundromat (2015)",
+      "title": "Creative Commons • Blender Open Movie",
+      "description": "(CC) Blender Foundation | gooseberry.blender.org • CC BY 3.0 • https://creativecommons.org/licenses/by/3.0/",
+      "infoHash": "c9e15763f722f23e98a29decdfae341b98d53056",
+      "sources": [
+        "tracker:udp://tracker.opentrackr.org:1337"
+      ]
+    }
+  ]
+}
