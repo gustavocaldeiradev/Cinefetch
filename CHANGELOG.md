@@ -2,7 +2,9 @@
 
 ## v0.9.6 — Metadata Language Fix
 
-**Estado / Status:** correções preparadas; compilação e publicação do instalador Windows pendentes. / Fixes prepared; Windows build and installer release pending.
+**Estado / Status:** instalador Windows x64 publicado como pré-release. / Windows x64 installer published as a pre-release.
+
+[Descarregar / Download v0.9.6](https://github.com/gustavocaldeiradev/Cinefetch/releases/download/v0.9.6/Instalar_CineFetch_v0.9.6_Windows_x64.exe)
 
 ### Português (Portugal)
 - O idioma da interface determina automaticamente o idioma dos pedidos de metadados ao TMDB: Português (Portugal) = `pt-PT`; English = `en-US`.
