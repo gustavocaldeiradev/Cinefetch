@@ -1,0 +1,18 @@
+{
+  "id": "dev.cinefetch.experimental",
+  "version": "0.1.0",
+  "name": "CineFetch Experimental",
+  "description": "Three Creative Commons Blender films for authorised torrent testing. / Três filmes Blender com licença Creative Commons para testes.",
+  "resources": [
+    "stream"
+  ],
+  "types": [
+    "movie"
+  ],
+  "idPrefixes": [
+    "tt1254207",
+    "tt1727587",
+    "tt4957236"
+  ],
+  "catalogs": []
+}
