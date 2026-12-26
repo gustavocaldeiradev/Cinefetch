@@ -21,6 +21,12 @@ O CineFetch reúne o catálogo do TMDB, as bibliotecas do Radarr e do Sonarr e a
 | Downloads | Acompanhar o progresso, iniciar ou parar transferências e manter a aplicação na área de notificação. |
 | Jellyfin | Configurar a integração opcional com o teu servidor. |
 
+### Torrentio para Stremio
+
+O Torrentio é um addon opcional. Para o configurar, copia o endereço do manifesto e adiciona-o nas Configurações do CineFetch. Depois, verifica o estado do addon.
+
+[https://torrentio.strem.fun/manifest.json](https://torrentio.strem.fun/manifest.json)
+
 ### Instalar a versão 2.0.0
 
 1. Fecha a versão anterior, incluindo o ícone na área de notificação.
@@ -39,6 +45,12 @@ CineFetch brings the TMDB catalogue, Radarr and Sonarr libraries, and the qBitto
 - Browse seasons and run automatic, interactive or Stremio searches for individual episodes.
 - Compare quality, language, size and seed counts. A dash means the addon supplied no valid count.
 - Monitor transfers from the app and keep it running in the system tray. Connect Jellyfin optionally.
+
+### Torrentio for Stremio
+
+Torrentio is an optional addon. Copy the manifest URL, add it in CineFetch Settings and check the addon status.
+
+[https://torrentio.strem.fun/manifest.json](https://torrentio.strem.fun/manifest.json)
 
 ### Install version 2.0.0
 
