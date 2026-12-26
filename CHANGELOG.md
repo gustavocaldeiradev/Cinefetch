@@ -2,7 +2,7 @@
 
 ## v2.0.0 — Windows x64
 
-[Instalador / Installer](https://github.com/gustavocaldeiradev/Cinefetch/releases/download/v2.0.0/CineFetch_2.0.0_Instalador_x64.zip) · [Portátil / Portable](https://github.com/gustavocaldeiradev/Cinefetch/releases/download/v2.0.0/CineFetch_2.0.0_Windows_x64.zip) · [Release](https://github.com/gustavocaldeiradev/Cinefetch/releases/tag/v2.0.0)
+[Download](https://github.com/gustavocaldeiradev/Cinefetch/releases/download/v2.0.0/CineFetch_2.0.0_Setup_x64.exe) · [Release](https://github.com/gustavocaldeiradev/Cinefetch/releases/tag/v2.0.0)
 
 ### Português
 

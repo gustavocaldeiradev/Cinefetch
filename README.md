@@ -5,7 +5,7 @@
 **Filmes e séries no Windows, da pesquisa à biblioteca.**  
 Find movies and TV shows, manage transfers and organise your library on Windows.
 
-[Descarregar a última versão · Download latest release](https://github.com/gustavocaldeiradev/Cinefetch/releases/latest) · [Histórico · Changelog](CHANGELOG.md) · [English](#english)
+[Download](https://github.com/gustavocaldeiradev/Cinefetch/releases/download/v2.0.0/CineFetch_2.0.0_Setup_x64.exe) · [Histórico · Changelog](CHANGELOG.md) · [English](#english)
 
 ## Português
 
@@ -30,7 +30,7 @@ O Torrentio é um addon opcional para filmes e séries. Copia o endereço do man
 ### Instalar a versão 2.0.0
 
 1. Fecha a versão anterior, incluindo o ícone na área de notificação.
-2. Extrai o [ZIP do instalador](https://github.com/gustavocaldeiradev/Cinefetch/releases/download/v2.0.0/CineFetch_2.0.0_Instalador_x64.zip) e executa `CineFetch_2.0.0_Setup_x64.exe`. Se preferires a [versão portátil](https://github.com/gustavocaldeiradev/Cinefetch/releases/download/v2.0.0/CineFetch_2.0.0_Windows_x64.zip), extrai o ZIP completo e abre `Iniciar.cmd`.
+2. Clica em [Download](https://github.com/gustavocaldeiradev/Cinefetch/releases/download/v2.0.0/CineFetch_2.0.0_Setup_x64.exe) e executa `CineFetch_2.0.0_Setup_x64.exe`.
 3. No primeiro arranque, mantém a ligação à Internet para descarregar os motores em falta. O Painel mostra o estado dos serviços antes de abrir Filmes.
 
 O instalador 2.0.0 não tem assinatura digital. Usa apenas fontes e conteúdos para os quais tens autorização.
@@ -55,7 +55,7 @@ Torrentio is an optional addon for movies and TV shows. Copy the manifest URL an
 ### Install version 2.0.0
 
 1. Exit the previous version, including its system tray icon.
-2. Extract the [installer ZIP](https://github.com/gustavocaldeiradev/Cinefetch/releases/download/v2.0.0/CineFetch_2.0.0_Instalador_x64.zip) and run `CineFetch_2.0.0_Setup_x64.exe`. For the [portable version](https://github.com/gustavocaldeiradev/Cinefetch/releases/download/v2.0.0/CineFetch_2.0.0_Windows_x64.zip), extract the entire ZIP and run `Iniciar.cmd`.
+2. Select [Download](https://github.com/gustavocaldeiradev/Cinefetch/releases/download/v2.0.0/CineFetch_2.0.0_Setup_x64.exe) and run `CineFetch_2.0.0_Setup_x64.exe`.
 3. Stay online during first launch to download missing engines. The dashboard checks service status before opening Movies.
 
 The 2.0.0 installer is unsigned. Use only sources and content you are authorised to access.
