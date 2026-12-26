@@ -23,14 +23,14 @@ O CineFetch reúne o catálogo do TMDB, as bibliotecas do Radarr e do Sonarr e a
 
 ### Torrentio para Stremio
 
-O Torrentio é um addon opcional. Para o configurar, copia o endereço do manifesto e adiciona-o nas Configurações do CineFetch. Depois, verifica o estado do addon.
+O Torrentio é um addon opcional para filmes e séries. Copia o endereço do manifesto e abre Configurações → Stremio — Addons → Gerir addons. Cola o endereço e seleciona Adicionar addon. Volta a Configurações e seleciona Atualizar estado.
 
 [https://torrentio.strem.fun/manifest.json](https://torrentio.strem.fun/manifest.json)
 
 ### Instalar a versão 2.0.0
 
 1. Fecha a versão anterior, incluindo o ícone na área de notificação.
-2. Em [Releases](https://github.com/gustavocaldeiradev/Cinefetch/releases), confirma a versão disponível. Para a 2.0.0, escolhe o instalador `CineFetch_2.0.0_Setup_x64.exe` ou extrai o ZIP portátil e executa `Iniciar.cmd`.
+2. Extrai o [ZIP do instalador](https://github.com/gustavocaldeiradev/Cinefetch/releases/download/v2.0.0/CineFetch_2.0.0_Instalador_x64.zip) e executa `CineFetch_2.0.0_Setup_x64.exe`. Se preferires a [versão portátil](https://github.com/gustavocaldeiradev/Cinefetch/releases/download/v2.0.0/CineFetch_2.0.0_Windows_x64.zip), extrai o ZIP completo e abre `Iniciar.cmd`.
 3. No primeiro arranque, mantém a ligação à Internet para descarregar os motores em falta. O Painel mostra o estado dos serviços antes de abrir Filmes.
 
 O instalador 2.0.0 não tem assinatura digital. Usa apenas fontes e conteúdos para os quais tens autorização.
@@ -48,14 +48,14 @@ CineFetch brings the TMDB catalogue, Radarr and Sonarr libraries, and the qBitto
 
 ### Torrentio for Stremio
 
-Torrentio is an optional addon. Copy the manifest URL, add it in CineFetch Settings and check the addon status.
+Torrentio is an optional addon for movies and TV shows. Copy the manifest URL and open Settings → Stremio — Addons → Manage addons. Paste the URL and select Add addon. Return to Settings and select Refresh status.
 
 [https://torrentio.strem.fun/manifest.json](https://torrentio.strem.fun/manifest.json)
 
 ### Install version 2.0.0
 
 1. Exit the previous version, including its system tray icon.
-2. Check the version available under [Releases](https://github.com/gustavocaldeiradev/Cinefetch/releases). For 2.0.0, run `CineFetch_2.0.0_Setup_x64.exe` or extract the portable ZIP and run `Iniciar.cmd`.
+2. Extract the [installer ZIP](https://github.com/gustavocaldeiradev/Cinefetch/releases/download/v2.0.0/CineFetch_2.0.0_Instalador_x64.zip) and run `CineFetch_2.0.0_Setup_x64.exe`. For the [portable version](https://github.com/gustavocaldeiradev/Cinefetch/releases/download/v2.0.0/CineFetch_2.0.0_Windows_x64.zip), extract the entire ZIP and run `Iniciar.cmd`.
 3. Stay online during first launch to download missing engines. The dashboard checks service status before opening Movies.
 
 The 2.0.0 installer is unsigned. Use only sources and content you are authorised to access.
