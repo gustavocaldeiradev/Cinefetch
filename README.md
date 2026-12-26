@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/cinefetch-logo.svg" width="88" alt="CineFetch"></p>
+<p align="center"><img src="assets/cinefetch-2.png" width="88" alt="CineFetch"></p>
 
 # CineFetch
 
