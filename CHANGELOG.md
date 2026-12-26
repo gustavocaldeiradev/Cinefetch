@@ -1,5 +1,21 @@
 # CineFetch — Changelog / Histórico de versões
 
+## v2.0.0 — Windows x64
+
+[Instalador / Installer](https://github.com/gustavocaldeiradev/Cinefetch/releases/download/v2.0.0/CineFetch_2.0.0_Instalador_x64.zip) · [Portátil / Portable](https://github.com/gustavocaldeiradev/Cinefetch/releases/download/v2.0.0/CineFetch_2.0.0_Windows_x64.zip) · [Release](https://github.com/gustavocaldeiradev/Cinefetch/releases/tag/v2.0.0)
+
+### Português
+
+- Gestão de filmes e séries com Radarr e Sonarr, pesquisa por episódio e progresso nas capas.
+- Os resultados dos addons Stremio mostram a contagem de seeds quando disponível. O traço (—) representa um valor desconhecido.
+- Integração opcional com Jellyfin e recuperação automática dos motores locais.
+
+### English
+
+- Movie and TV library management with Radarr and Sonarr, episode search and progress on posters.
+- Stremio results show seed counts when available. A dash (—) means the count is unknown.
+- Optional Jellyfin integration and automatic recovery of local engines.
+
 ## v1.0.0 — All-in-One
 
 **Estado / Status:** versão oficial publicada para Windows x64. / Official Windows x64 release published.
