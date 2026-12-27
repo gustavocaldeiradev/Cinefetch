@@ -5,13 +5,15 @@
 **Filmes e séries no Windows, da pesquisa à biblioteca.**  
 Find movies and TV shows, manage transfers and organise your library on Windows.
 
-[Download](https://github.com/gustavocaldeiradev/Cinefetch/releases/download/v2.0.0/CineFetch_2.0.0_Setup_x64.exe) · [Histórico · Changelog](CHANGELOG.md) · [English](#english)
+[Download](https://github.com/gustavocaldeiradev/Cinefetch/releases/download/v2.0.4/CineFetch_2.0.4_Setup_x64.exe) · [Histórico · Changelog](CHANGELOG.md) · [English](#english)
 
 ## Português
 
 O CineFetch reúne o catálogo do TMDB, as bibliotecas do Radarr e do Sonarr e a fila do qBittorrent numa aplicação para Windows x64. Este repositório reúne a documentação e as versões públicas do programa.
 
-### CineFetch 2.0.0
+### CineFetch 2.0.4
+
+**Nova versão disponível.** Menu de notificação com tema escuro, novo logótipo, navegação por teclado, três tamanhos de capas e gestão de atualizações. [Ver histórico](CHANGELOG.md).
 
 | Área | O que podes fazer |
 | --- | --- |
@@ -27,19 +29,21 @@ O Torrentio é um addon opcional para filmes e séries. Copia o endereço do man
 
 [https://torrentio.strem.fun/manifest.json](https://torrentio.strem.fun/manifest.json)
 
-### Instalar a versão 2.0.0
+### Instalar a versão 2.0.4
 
 1. Fecha a versão anterior, incluindo o ícone na área de notificação.
-2. Clica em [Download](https://github.com/gustavocaldeiradev/Cinefetch/releases/download/v2.0.0/CineFetch_2.0.0_Setup_x64.exe) e executa `CineFetch_2.0.0_Setup_x64.exe`.
+2. Clica em [Download](https://github.com/gustavocaldeiradev/Cinefetch/releases/download/v2.0.4/CineFetch_2.0.4_Setup_x64.exe) e executa `CineFetch_2.0.4_Setup_x64.exe`.
 3. No primeiro arranque, mantém a ligação à Internet para descarregar os motores em falta. O Painel mostra o estado dos serviços antes de abrir Filmes.
 
-O instalador 2.0.0 não tem assinatura digital. Usa apenas fontes e conteúdos para os quais tens autorização.
+O instalador 2.0.4 não tem assinatura digital. Usa apenas fontes e conteúdos para os quais tens autorização.
 
 ## English
 
 CineFetch brings the TMDB catalogue, Radarr and Sonarr libraries, and the qBittorrent queue together on Windows x64. This repository hosts documentation and public releases.
 
-### CineFetch 2.0.0
+### CineFetch 2.0.4
+
+**New version available.** Dark system tray menu, updated logo, keyboard scrolling, three poster sizes and update management. [View changelog](CHANGELOG.md).
 
 - Search TMDB and add movies or shows to the appropriate library.
 - Browse seasons and run automatic, interactive or Stremio searches for individual episodes.
@@ -52,10 +56,10 @@ Torrentio is an optional addon for movies and TV shows. Copy the manifest URL an
 
 [https://torrentio.strem.fun/manifest.json](https://torrentio.strem.fun/manifest.json)
 
-### Install version 2.0.0
+### Install version 2.0.4
 
 1. Exit the previous version, including its system tray icon.
-2. Select [Download](https://github.com/gustavocaldeiradev/Cinefetch/releases/download/v2.0.0/CineFetch_2.0.0_Setup_x64.exe) and run `CineFetch_2.0.0_Setup_x64.exe`.
+2. Select [Download](https://github.com/gustavocaldeiradev/Cinefetch/releases/download/v2.0.4/CineFetch_2.0.4_Setup_x64.exe) and run `CineFetch_2.0.4_Setup_x64.exe`.
 3. Stay online during first launch to download missing engines. The dashboard checks service status before opening Movies.
 
-The 2.0.0 installer is unsigned. Use only sources and content you are authorised to access.
+The 2.0.4 installer is unsigned. Use only sources and content you are authorised to access.

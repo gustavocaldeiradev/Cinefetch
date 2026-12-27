@@ -1,5 +1,27 @@
 # CineFetch — Changelog / Histórico de versões
 
+## v2.0.4 — Windows x64
+
+[Download](https://github.com/gustavocaldeiradev/Cinefetch/releases/download/v2.0.4/CineFetch_2.0.4_Setup_x64.exe) · [Release](https://github.com/gustavocaldeiradev/Cinefetch/releases/tag/v2.0.4)
+
+- PT: Menu da área de notificação com tema escuro e novo logótipo nos avisos do Windows.
+- EN: Dark system tray menu and updated logo in Windows notifications.
+
+## v2.0.3
+
+- PT: Desloca as páginas com as setas ↑ e ↓, sem clicar primeiro no conteúdo.
+- EN: Scroll pages with the Up and Down arrow keys without clicking the content first.
+
+## v2.0.2
+
+- PT: Três tamanhos de capas, qBittorrent minimizado e gestão de atualizações nas Configurações.
+- EN: Three poster sizes, minimized qBittorrent startup and update management in Settings.
+
+## v2.0.1
+
+- PT: Deteção de novas versões através do GitHub e verificação SHA-256 do instalador.
+- EN: New version detection through GitHub and SHA-256 installer verification.
+
 ## v2.0.0 — Windows x64
 
 [Download](https://github.com/gustavocaldeiradev/Cinefetch/releases/download/v2.0.0/CineFetch_2.0.0_Setup_x64.exe) · [Release](https://github.com/gustavocaldeiradev/Cinefetch/releases/tag/v2.0.0)
